@@ -1,5 +1,7 @@
 # subget
 
+*This script was created with the help of AI (opencode).*
+
 [Русская версия](README_ru.md)
 
 Simple tool to fetch VPN configs from subscription URLs with custom HWID headers.

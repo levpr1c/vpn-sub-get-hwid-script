@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# This script was created with the help of AI (opencode)
 import requests
 import base64
 import argparse
